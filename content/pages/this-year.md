@@ -17,6 +17,23 @@ tags:
 
 ---
 
+### Nov 2026
+
+- Tested [google authenticator 2fa](https://github.com/dgkim-lab/example/tree/main/google-authenticator/google-authenticator-2fa-sample-app)
+
+### Oct 2026
+
+- Tested [yubikey fido2 2fa](https://github.com/dgkim-lab/example/tree/main/yubikey/yubikey-2fa-sample-app)
+- Reset `pico-pc` for `hermes agent` only (was hosting proxmox ve)
+- Started a new Job
+- Tested [hermes agent](https://hermes-agent.nousresearch.com/)
+- Updated my devices to `ubuntu 26.04` (were running `ubuntu 24.04`)
+
+### Sep 2026
+
+- Vibe code [game](https://github.com/dgkim-lab/game)
+- Tested [directus](https://directus.com/)
+
 ### Aug 2026
 
 - Created new App [pantry-pal](https://github.com/dgkim-lab/pantry-pal)
