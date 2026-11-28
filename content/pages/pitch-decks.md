@@ -17,3 +17,4 @@ tags:
 ---
 
 - [동네장바구니_스타트업_피칭덱_공유용](/uploads/pitch-decks/동네장바구니_스타트업_피칭덱_공유용.pdf) 2026-09-18
+- [스타트업_페인포인트공유_포털](/uploads/pitch-decks/jayeongeop-pitch-deck-ko.pdf) 2026-11-27
