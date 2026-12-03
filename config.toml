@@ -146,7 +146,7 @@ enableRobotsTXT = true
   [params.footer]
     enable = true
     #  Custom content (HTML format is supported)
-    custom = '<a href="/about/">About</a> | <a href="/pages/about-fsf-member/">FSF Member</a>'
+    custom = '<a href="/about/">About</a> | <a href="/pages/about-fsf-member/">FSF Member</a> | <a href="/privacy/">Privacy Policy</a>'
     #  whether to show Hugo and theme info
     hugo = true
     #  Hosted on (HTML format is supported)
