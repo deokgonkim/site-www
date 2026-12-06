@@ -16,6 +16,29 @@ tags:
   - "year"
 ---
 
+### Nov 2026
+
+- [Introducing Gemini 4 Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+- [Introducing Claude Fable 5.2 and Claude Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)
+
+### Oct 2026
+
+- [Google Docs, Drive supports Markdown file](https://workspaceupdates.googleblog.com/2026/10/preview-edit-and-collaborate-on-Markdown-files-natively-across-Drive-and-Docs.html)
+
+### Sep 2026
+
+- [Google introducing Gemini 4 Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/)
+- [OpenAI introducing Dots](https://openai.com/index/introducing-dots/)
+- [Meta introducing Muse Charm](https://www.meta.com/muse-charm/?srsltid=AU7gw4WSeZYxVuMM6eGJM4ofZQOwT3JIIlnhqQcMxQF6ITiDT8Oe4GNs)
+- [Meta introducing Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)
+- [Introducing GPT 6 luna](https://openai.com/index/introducing-gpt-6-sol-and-luna/)
+- [Introducing Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5)
+- [Introducing Googlebook](https://blog.google/products-and-platforms/devices/googlebook/pre-order-googlebook/)
+- [Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev)
+- [Introducing iPhone Duo](https://www.apple.com/newsroom/2026/09/apple-unveils-iphone-duo/)
+- [GPT-6 Astra: A new generation of intelligence | OpenAI](https://openai.com/index/gpt-6-astra/)
+- [Nvidia to buy open-source AI platform Hugging Face for $13bn](https://www.ft.com/content/776dcb01-75cd-44df-bc52-63ca76d5718d?syn-25a6b1a6=1)
+
 ### Aug 2026
 
 - [Introducing Qwen 3.8 Max](https://qwen.ai/blog?id=qwen3.8)

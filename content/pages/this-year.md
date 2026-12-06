@@ -1,7 +1,7 @@
 ---
 # Title of your post. If not set, filename will be used.
 title: "This Year"
-date: 2026-09-01T10:00:00+09:00
+date: 2026-12-06T11:00:00+09:00
 draft: false
 
 # Set weigth to 1 to mark this post as sticky post.
@@ -17,8 +17,22 @@ tags:
 
 ---
 
+### Dec 2026
+
+- Experimented with AI `Agent Orchestration` / `Multi-Agent Workflows`
+  - `Hermes Agent` for task coordination
+  - `Claude Code` for coding tasks
+  - Used `tmux` to observe coding sessions in real time
+  - `Hermes Agent` powered by a local LLM
+  - `Claude Code` powered by Anthropic's Claude model
+
 ### Nov 2026
 
+- Start using `Hermes agent`
+  - Ordering via slack
+  - Periodic task
+  - Server access (restricted permission)
+  - Google API ( google drive, google mail, ... )
 - Tested [google authenticator 2fa](https://github.com/dgkim-lab/example/tree/main/google-authenticator/google-authenticator-2fa-sample-app)
 
 ### Oct 2026
