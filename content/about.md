@@ -10,3 +10,5 @@ draft: false
   - This Site : https://www.deokgon.kim/
 
   - Resume (Notion) : https://dgkimnet.notion.site/Resume-58f455f0ab3d4c5c853f18420d2c57ba
+
+  - [Public encryption key](/public-key/)
