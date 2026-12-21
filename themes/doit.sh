@@ -1,6 +1,6 @@
 #!/bin/bash
 
-mkdir doit
+set -e
 
 git clone --depth 1 https://github.com/HEIGE-PCloud/DoIt ./doit
 
