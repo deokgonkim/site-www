@@ -1,11 +1,40 @@
 ---
-title: "Public encryption key"
-description: "Download Deokgon Kim's public X.509 certificate for CMS encryption."
+title: "Public encryption keys"
+description: "Download Deokgon Kim's OpenPGP public key or X.509 certificate to encrypt messages and files."
 draft: false
 ---
 
-To send me an encrypted message or file, download my public certificate and
-use it to encrypt your content. Send me the resulting `message.cms` file.
+Use my OpenPGP key with GPG or my X.509 certificate with Windows PowerShell
+or OpenSSL. Before sending sensitive information, confirm the fingerprint
+with me through a separate trusted channel.
+
+## OpenPGP (GPG)
+
+[Download dgkim.asc](/dgkim.asc) (ASCII-armored public key for `dgkim@dgkim.net`)
+
+Check the primary key fingerprint before importing the key.
+
+```sh
+gpg --show-keys --fingerprint dgkim.asc
+```
+
+The primary key fingerprint should match this value.
+
+```text
+CC7A 2D95 FE2E 6612 70D0  F836 B74C 119E 0ADF 6438
+```
+
+Import the verified key and encrypt your file. Replace `message.txt` with
+your file name and send me `message.gpg`.
+
+```sh
+gpg --import dgkim.asc
+gpg --output message.gpg --encrypt --recipient CC7A2D95FE2E661270D0F836B74C119E0ADF6438 message.txt
+```
+
+## X.509 certificate (CMS)
+
+Download the certificate for your tool and send me the resulting `message.cms` file.
 
 - [Download dgkim.cer for Windows PowerShell](/dgkim.cer) (DER)
 - [Download dgkim.pem for OpenSSL](/dgkim.pem) (PEM)
@@ -13,17 +42,16 @@ use it to encrypt your content. Send me the resulting `message.cms` file.
 Both files contain the same self-signed RSA 3072-bit certificate for
 document encryption (CN=dgkim). It expires on **21 December 2027 at 23:30 UTC**.
 
-## Verify the certificate
+### Verify the certificate
 
-Before sending sensitive information, confirm this SHA-256 fingerprint
-with me through a separate trusted channel.
+Compare the SHA-256 fingerprint with the value below.
 
 ```text
 39:CC:40:F2:0A:B1:94:29:DD:E3:11:34:93:AF:7A:54:
 1E:67:9E:98:8F:B2:EF:F5:63:D8:00:D3:AF:39:16:A0
 ```
 
-## Windows PowerShell
+### Windows PowerShell
 
 Check the DER file hash against the fingerprint above, ignoring colons.
 
@@ -38,7 +66,7 @@ Protect-CmsMessage -To .\dgkim.cer -Content 'Hello' |
     Set-Content message.cms -Encoding ascii
 ```
 
-## OpenSSL
+### OpenSSL
 
 Check the certificate fingerprint.
 
