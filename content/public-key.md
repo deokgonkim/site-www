@@ -12,6 +12,8 @@ with me through a separate trusted channel.
 
 [Download dgkim.asc](/dgkim.asc) (ASCII-armored public key for `dgkim@dgkim.net`)
 
+[Try GPG encryption in your browser](https://public.dgkim.net/gpg/) with a sample message.
+
 Check the primary key fingerprint before importing the key.
 
 ```sh
@@ -33,6 +35,8 @@ gpg --output message.gpg --encrypt --recipient CC7A2D95FE2E661270D0F836B74C119E0
 ```
 
 ## X.509 certificate (CMS)
+
+[Try CMS encryption in your browser](https://public.dgkim.net/cms/) with a sample message.
 
 Download the certificate for your tool and send me the resulting `message.cms` file.
 
