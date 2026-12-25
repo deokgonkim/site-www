@@ -1,7 +1,7 @@
 #baseURL = 'https://www.deokgon.kim/'
 #baseURL = 'https://www.dgkim.net/'
 baseURL = '/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'Deokgon Kim'
 # theme = "geekblog"
 theme = "doit"
