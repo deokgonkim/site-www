@@ -34,7 +34,7 @@ gpg --import dgkim.asc
 gpg --output message.gpg --encrypt --recipient CC7A2D95FE2E661270D0F836B74C119E0ADF6438 message.txt
 ```
 
-## X.509 certificate (CMS)
+## Sectigo S/MIME certificate (CMS)
 
 [Try CMS encryption in your browser](https://public.dgkim.net/cms/) with a sample message.
 
@@ -43,16 +43,21 @@ Download the certificate for your tool and send me the resulting `message.cms` f
 - [Download dgkim.cer for Windows PowerShell](/dgkim.cer) (DER)
 - [Download dgkim.pem for OpenSSL](/dgkim.pem) (PEM)
 
-Both files contain the same self-signed RSA 3072-bit certificate for
-document encryption (CN=dgkim). It expires on **21 December 2027 at 23:30 UTC**.
+Both files contain the same RSA 3072-bit certificate for `dgkim@dgkim.net`,
+issued by **Sectigo Public Email Protection CA R36**. It expires on
+**25 December 2027 at 23:59:59 UTC**.
+
+To send an encrypted email, import the certificate for `dgkim@dgkim.net`
+in your S/MIME-capable mail client and enable S/MIME encryption when
+composing the message.
 
 ### Verify the certificate
 
 Compare the SHA-256 fingerprint with the value below.
 
 ```text
-39:CC:40:F2:0A:B1:94:29:DD:E3:11:34:93:AF:7A:54:
-1E:67:9E:98:8F:B2:EF:F5:63:D8:00:D3:AF:39:16:A0
+D7:C3:BE:CB:AC:98:31:92:4B:B4:5C:E0:72:8E:0C:DC:
+3D:4C:6F:95:23:58:FD:02:77:63:A8:14:EC:E0:F2:5F
 ```
 
 ### Windows PowerShell
@@ -63,11 +68,26 @@ Check the DER file hash against the fingerprint above, ignoring colons.
 (Get-FileHash .\dgkim.cer -Algorithm SHA256).Hash
 ```
 
-Encrypt a short message using the downloaded certificate directly.
+Download [encrypt-envelopedcms.ps1](/encrypt-envelopedcms.ps1). It uses
+.NET's `EnvelopedCms` and reads the downloaded certificate directly. Encrypt
+a short message or a file and send me the resulting CMS file.
 
 ```powershell
-Protect-CmsMessage -To .\dgkim.cer -Content 'Hello' |
+.\encrypt-envelopedcms.ps1 -CertificatePath .\dgkim.cer -Message 'Hello' |
     Set-Content message.cms -Encoding ascii
+
+.\encrypt-envelopedcms.ps1 -CertificatePath .\dgkim.cer -Path .\input.zip |
+    Set-Content file.cms -Encoding ascii
+```
+
+To decrypt a message addressed to you, use
+[decrypt-envelopedcms.ps1](/decrypt-envelopedcms.ps1) with the matching
+certificate and private key in your Windows certificate store. Use
+`-OutFile` to restore a binary file.
+
+```powershell
+.\decrypt-envelopedcms.ps1 -Path .\message.cms
+.\decrypt-envelopedcms.ps1 -Path .\file.cms -OutFile .\restored.zip
 ```
 
 ### OpenSSL
